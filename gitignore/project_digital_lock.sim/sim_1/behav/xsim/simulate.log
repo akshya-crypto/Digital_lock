@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+                   0in=0,enter=0,wrong=x,unlocked=x,reset=1
+                   5in=0,enter=0,wrong=0,unlocked=0,reset=1
+                  10in=1,enter=1,wrong=0,unlocked=0,reset=0
+                  20in=1,enter=0,wrong=0,unlocked=0,reset=0
+                  30in=0,enter=1,wrong=0,unlocked=0,reset=0
+                  40in=0,enter=0,wrong=0,unlocked=0,reset=0
+                  50in=1,enter=1,wrong=0,unlocked=0,reset=0
+                  60in=1,enter=0,wrong=0,unlocked=0,reset=0
+                  70in=1,enter=1,wrong=0,unlocked=0,reset=0
+                  80in=1,enter=0,wrong=0,unlocked=0,reset=0
+                  90in=1,enter=1,wrong=0,unlocked=0,reset=0
+                 100in=1,enter=0,wrong=0,unlocked=0,reset=0
+                 105in=1,enter=0,wrong=1,unlocked=0,reset=0
+                 115in=1,enter=0,wrong=0,unlocked=0,reset=0
+                 120in=1,enter=0,wrong=0,unlocked=0,reset=1
+                 130in=1,enter=1,wrong=0,unlocked=0,reset=0
+                 140in=1,enter=0,wrong=0,unlocked=0,reset=0
+                 150in=1,enter=1,wrong=0,unlocked=0,reset=0
+                 160in=1,enter=0,wrong=0,unlocked=0,reset=0
+                 170in=1,enter=1,wrong=0,unlocked=0,reset=0
+                 180in=1,enter=0,wrong=0,unlocked=0,reset=0
+                 190in=0,enter=1,wrong=0,unlocked=0,reset=0
+                 200in=0,enter=0,wrong=0,unlocked=0,reset=0
+                 210in=0,enter=1,wrong=0,unlocked=0,reset=0
+                 220in=0,enter=0,wrong=0,unlocked=0,reset=0
+                 225in=0,enter=0,wrong=1,unlocked=0,reset=0
+                 235in=0,enter=0,wrong=0,unlocked=0,reset=0
+$finish called at time : 240 ns : File "C:/Users/aksha/OneDrive/Desktop/coding/verilog/digital_lock.v" Line 134

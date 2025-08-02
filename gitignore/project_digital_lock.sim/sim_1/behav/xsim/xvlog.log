@@ -1,0 +1,5 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/aksha/OneDrive/Desktop/coding/verilog/digital_lock.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_lock
+INFO: [VRFC 10-311] analyzing module tb_digitallock
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/VivadoProjects/project_digital_lock/project_digital_lock.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
